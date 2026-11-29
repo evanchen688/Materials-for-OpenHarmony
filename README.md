@@ -33,15 +33,6 @@ As a voice interaction entry, the XiaoZhi AI chatbot leverages the AI capabiliti
 
 ## Hardware
 
-### Breadboard DIY Practice
-
-Follow the step-by-step breadboard tutorial:
-
-👉 [ESP32-S3 Breadboard Tutorial](https://docs.xiaozhi.me/en/hardware/breadboard-esp32-s3.html)
-
-Breadboard demo:
-
-![Breadboard Demo](docs/v1/wiring2.jpg)
 
 ### Supports 138 Board Directories and 171 Release Variants (Partial List)
 
@@ -105,7 +96,6 @@ For beginners, it is recommended to use the firmware that can be flashed without
 
 The firmware connects to the official [xiaozhi.me](https://xiaozhi.me) server by default. Personal users can register an account to use the Qwen real-time model for free.
 
-👉 [Beginner's Firmware Flashing Guide](https://docs.xiaozhi.me/en/firmware/flashing.html)
 
 ### Development Environment
 
@@ -129,7 +119,6 @@ Use the `release/v6.1` branch rather than the `v6.1` release tag: an ESP32-C3 Wi
 
 If you already have a XiaoZhi AI chatbot device and have connected to the official server, you can log in to the [xiaozhi.me](https://xiaozhi.me) console for configuration.
 
-👉 [Backend Operation Video Tutorial (Old Interface)](https://www.bilibili.com/video/BV1jUCUY2EKM/)
 
 ## Related Open Source Projects
 
