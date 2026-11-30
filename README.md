@@ -4,7 +4,7 @@
 
 ## Introduction
 
-As a voice interaction entry, the XiaoZhi AI chatbot leverages the AI capabilities of large models like Qwen / DeepSeek, and achieves multi-terminal control via the MCP protocol.
+As a voice interaction entry, the XiaoZhi AI chatbot leverages the AI capabilities of large models like Qwen / DeepSeek, and achieves multi-terminal control via the MCP protocol, running on ESP32-S3 developing boards. 
 
 <img src="docs/mcp-based-graph.jpg" alt="Control everything via MCP" width="320">
 
