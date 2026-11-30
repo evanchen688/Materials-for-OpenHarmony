@@ -4,7 +4,7 @@
 
 ## 介绍
 
-小智 AI 聊天机器人作为一个语音交互入口，利用 Qwen / DeepSeek 等大模型的 AI 能力，通过 MCP 协议实现多端控制。
+小智 AI 聊天机器人是一个语音交互入口，利用 Qwen / DeepSeek 等大模型的 AI 能力，通过 MCP 协议实现多端控制，并运行在ESP32-S3硬件开发板上。
 
 <img src="docs/mcp-based-graph.jpg" alt="通过MCP控制万物" width="320">
 
